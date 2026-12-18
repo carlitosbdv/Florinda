@@ -1,0 +1,13 @@
+MI FLORINDA 🤍🐢 — REGALO DE PRIMER ANIVERSARIO
+
+La página está en index.html. Las nueve fotos están en assets/fotos y tu audio está en assets/audio/mi-audio.m4a.
+
+El formulario está configurado para preparar un mensaje de WhatsApp al +53 5149 8894. Al enviar, Helen debe tocar enviar en WhatsApp para que recibas su elección.
+
+Lugares: Tiki Sur y JJ (JotaJota), además de la opción «Sorpréndeme, tú eliges».
+
+La carta todavía es provisional: cuando me mandes tu texto, se sustituye por tu carta definitiva.
+
+Para probar: abre index.html en un navegador moderno. Para que el QR funcione desde cualquier teléfono, publica toda la carpeta en un hosting web (por ejemplo, Vercel) y crea el QR con el enlace público final. No generes el QR usando una ruta local.
+
+Nota: la página usa Google Fonts si hay conexión; si no, utilizará fuentes de respaldo.
